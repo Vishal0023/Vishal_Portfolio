@@ -1,32 +1,28 @@
-// import './App.css'
-
+// import './App.css';
 // import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-// import Home from './pages/Hero';
 // import Layout from './sections/Layout';
-// import Skills from './pages/Skills';
+// import Landing from './pages/Landing';
 
 
 // export default function App() {
-//  return (
+//   return (
 //     <Router>
 //       <Routes>
-//       <Route path="/" element={<Layout />}>
-//           <Route index element={<Home />} />
-//           <Route path="skill" element={<Skills />} />
+//         <Route path="/" element={<Layout />}>
+//           <Route index element={<Landing />} />
+            
+//           {/* Add other nested routes here */}
 //         </Route>
 //       </Routes>
 //     </Router>
-//  )
+//   );
 // }
 
 
-
-
 import './App.css';
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import Layout from './sections/Layout';
 import Landing from './pages/Landing';
-
 
 export default function App() {
   return (
@@ -34,10 +30,10 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Landing />} />
-            
           {/* Add other nested routes here */}
         </Route>
       </Routes>
     </Router>
   );
 }
+
